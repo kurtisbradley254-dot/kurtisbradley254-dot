@@ -16,9 +16,9 @@ Bridging **Agile/IT delivery** and **enterprise Governance, Risk & Compliance (G
 
 | Project Repository | Problem Solved | Key Guardrails & Delivery Controls |
 | :--- | :--- | :--- |
-| **[Governed AI Meeting-to-Action Tracker](https://github.com)** | Converts unstructured meeting transcripts into validated project action items without leaking sensitive data or guessing owners. | Pre-call regex PII redaction, API 503 retry/fallback, strict Pydantic JSON schemas, confidence routing (`<0.80`), and HITL approval logging. |
-| **[AI Feature Readiness & Change-Impact Gatekeeper](https://github.com)** | Evaluates AI release tickets against production Definition of Done (DoD) standards prior to sprint deployment. | Credential/IP sanitization, deterministic `NO_GO` hard-blocks when eval benchmarks, rollback plans, or token spend caps are missing, and CAB sign-off logs. |
-| **[IT Incident Post-Mortem & Sprint Blocker Triage](https://github.com)** | Triages live IT incident logs and sprint blockers to prevent SLA breaches and infrastructure secret exposure. | Secret/token/IP scrubbing, deterministic `Sev-1/Sev-2` on-call paging escalation, low-confidence backlog routing, and owner override audit trails. |
+| **[Governed AI Meeting-to-Action Tracker](https://github.com/kurtisbradley254-dot/Governed-Ai-Meeting-Tracker)** | Converts unstructured meeting transcripts into validated project action items without leaking sensitive data or guessing owners. | Pre-call regex PII redaction, API 503 retry/fallback, strict Pydantic JSON schemas, confidence routing (`<0.80`), and HITL approval logging. |
+| **[AI Feature Readiness & Change-Impact Gatekeeper](https://github.com/kurtisbradley254-dot/AI-Feature-Readiness-Gatekeeper)** | Evaluates AI release tickets against production Definition of Done (DoD) standards prior to sprint deployment. | Credential/IP sanitization, deterministic `NO_GO` hard-blocks when eval benchmarks, rollback plans, or token spend caps are missing, and CAB sign-off logs. |
+| **[IT Incident Post-Mortem & Sprint Blocker Triage](https://github.com/kurtisbradley254-dot/IT-Incident-Sprint-Blocker-Triage)** | Triages live IT incident logs and sprint blockers to prevent SLA breaches and infrastructure secret exposure. | Secret/token/IP scrubbing, deterministic `Sev-1/Sev-2` on-call paging escalation, low-confidence backlog routing, and owner override audit trails. |
 
 ---
 
@@ -27,9 +27,9 @@ Bridging **Agile/IT delivery** and **enterprise Governance, Risk & Compliance (G
 
 | Project Repository | Target Frameworks | Key Guardrails & Assurance Controls |
 | :--- | :--- | :--- |
-| **[HIPAA & HITRUST PHI Sanitizer + BAA Auditor](https://github.com)** | **HIPAA (45 CFR Part 164)**, **NIST SP 800-66**, **HITRUST CSF** | Automated Safe Harbor PHI de-identification (SSN, MRN, DOB, IP, contact info), zero-trust BAA and encryption hard-stops, and Privacy Officer remediation logs. |
-| **[AI Governance & Shadow AI Risk Assessor](https://github.com)** | **NIST AI RMF 1.0**, **ISO/IEC 42001**, **EU AI Act**, **OWASP LLM Top 10** | Prompt-injection neutralization (`OWASP LLM01`), EU AI Act high-risk tiering, hard-stops on unapproved PII/training retention, and Governance Committee registers. |
-| **[Multi-Framework GRC Control Cross-Walk & Gap Analyzer](https://github.com)** | **SOC 2 TSC**, **ISO/IEC 27001:2022**, **NIST CSF 2.0**, **NIST 800-53**, **GDPR**, **PCI-DSS** | Cloud ARN/IP sanitization, verbatim evidence-only citation gate (zero inferred compliance), automated POA&M gap classification, and auditor sign-off exports. |
+| **[HIPAA & HITRUST PHI Sanitizer + BAA Auditor](https://github.com/kurtisbradley254-dot/HIPAA-PHI-Sanitizer-BAA-Auditor)** | **HIPAA (45 CFR Part 164)**, **NIST SP 800-66**, **HITRUST CSF** | Automated Safe Harbor PHI de-identification (SSN, MRN, DOB, IP, contact info), zero-trust BAA and encryption hard-stops, and Privacy Officer remediation logs. |
+| **[AI Governance & Shadow AI Risk Assessor](https://github.com/kurtisbradley254-dot/AI-Governance-Shadow-AI-Assessor)** | **NIST AI RMF 1.0**, **ISO/IEC 42001**, **EU AI Act**, **OWASP LLM Top 10** | Prompt-injection neutralization (`OWASP LLM01`), EU AI Act high-risk tiering, hard-stops on unapproved PII/training retention, and Governance Committee registers. |
+| **[Multi-Framework GRC Control Cross-Walk & Gap Analyzer](https://github.com/kurtisbradley254-dot/Multi-Framework-GRC-Control-Crosswalk)** | **SOC 2 TSC**, **ISO/IEC 27001:2022**, **NIST CSF 2.0**, **NIST 800-53**, **GDPR**, **PCI-DSS** | Cloud ARN/IP sanitization, verbatim evidence-only citation gate (zero inferred compliance), automated POA&M gap classification, and auditor sign-off exports. |
 
 ---
 

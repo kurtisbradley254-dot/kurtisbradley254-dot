@@ -30,6 +30,7 @@ Bridging **Agile/IT delivery** and **enterprise Governance, Risk & Compliance (G
 | **[HIPAA & HITRUST PHI Sanitizer + BAA Auditor](https://github.com/kurtisbradley254-dot/HIPAA-PHI-Sanitizer-BAA-Auditor)** | **HIPAA (45 CFR Part 164)**, **NIST SP 800-66**, **HITRUST CSF** | Automated Safe Harbor PHI de-identification (SSN, MRN, DOB, IP, contact info), zero-trust BAA and encryption hard-stops, and Privacy Officer remediation logs. |
 | **[AI Governance & Shadow AI Risk Assessor](https://github.com/kurtisbradley254-dot/AI-Governance-Shadow-AI-Assessor)** | **NIST AI RMF 1.0**, **ISO/IEC 42001**, **EU AI Act**, **OWASP LLM Top 10** | Prompt-injection neutralization (`OWASP LLM01`), EU AI Act high-risk tiering, hard-stops on unapproved PII/training retention, and Governance Committee registers. |
 | **[Multi-Framework GRC Control Cross-Walk & Gap Analyzer](https://github.com/kurtisbradley254-dot/Multi-Framework-GRC-Control-Crosswalk)** | **SOC 2 TSC**, **ISO/IEC 27001:2022**, **NIST CSF 2.0**, **NIST 800-53**, **GDPR**, **PCI-DSS** | Cloud ARN/IP sanitization, verbatim evidence-only citation gate (zero inferred compliance), automated POA&M gap classification, and auditor sign-off exports. |
+| [Security Baseline & Vulnerability Compliance Auditor](https://github.com) | NIST SP 800-53, CIS Controls v8, SOC 2, CompTIA Security+ | Ordered ARN/IP sanitization, structural IAM wildcard & public SSH/RDP (`0.0.0.0/0`, `::/0`) hard-stops, CVSS >= 9.0 & legacy TLS gates, and validated POA&M sign-off |
 
 ---
 

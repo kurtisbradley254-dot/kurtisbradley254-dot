@@ -6,8 +6,9 @@ Bridging **Agile/IT delivery** and **enterprise Governance, Risk & Compliance (G
 
 ### Core Competencies & Frameworks
 * **IT & AI Project Management:** Hybrid Agile / SDLC Governance, AI Definition of Done (DoD), Change Advisory Board (CAB) Release Gates, SLA Incident Triage, LLM Evaluation & Drift Controls.
-* **Governance, Risk & Compliance (GRC):** NIST AI RMF 1.0, ISO/IEC 42001:2023 (AIMS), EU AI Act, OWASP Top 10 for LLMs, HIPAA Privacy & Security Rules (45 CFR Part 164), HITRUST CSF, NIST SP 800-66, SOC 2 (TSC), ISO/IEC 27001:2022, NIST CSF 2.0, NIST SP 800-53, GDPR, PCI-DSS v4.0.
-* **Technical Stack:** Python, Google Gemini API (Structured Outputs), Pydantic Schema Validation, Pandas, ipywidgets, Regex Sanitization, Audit Logging.
+* **Governance, Risk & Compliance (GRC):** NIST AI RMF 1.0, ISO/IEC 42001:2023 (AIMS), EU AI Act, OWASP Top 10 for LLMs, HIPAA Security & Privacy Rules (45 CFR Part 164), HITRUST CSF, NIST SP 800-53, NIST OSCAL v1.1.2, SOC 2 (TSC), ISO/IEC 27001:2022, NIST CSF 2.0, GDPR, PCI-DSS v4.0.
+* **GRC Engineering & Technical Stack:** Python, Google Gemini API (Structured Outputs), Pydantic Schema Validation, Terraform (IaC), Open Policy Agent (OPA / Rego / Conftest), Checkov, GitHub Actions CI/CD Gates, Pandas, `ipywidgets`, Regex Sanitization, Audit Logging.
+
 
 ---
 
@@ -31,6 +32,7 @@ Bridging **Agile/IT delivery** and **enterprise Governance, Risk & Compliance (G
 | **[AI Governance & Shadow AI Risk Assessor](https://github.com/kurtisbradley254-dot/AI-Governance-Shadow-AI-Assessor)** | **NIST AI RMF 1.0**, **ISO/IEC 42001**, **EU AI Act**, **OWASP LLM Top 10** | Prompt-injection neutralization (`OWASP LLM01`), EU AI Act high-risk tiering, hard-stops on unapproved PII/training retention, and Governance Committee registers. |
 | **[Multi-Framework GRC Control Cross-Walk & Gap Analyzer](https://github.com/kurtisbradley254-dot/Multi-Framework-GRC-Control-Crosswalk)** | **SOC 2 TSC**, **ISO/IEC 27001:2022**, **NIST CSF 2.0**, **NIST 800-53**, **GDPR**, **PCI-DSS** | Cloud ARN/IP sanitization, verbatim evidence-only citation gate (zero inferred compliance), automated POA&M gap classification, and auditor sign-off exports. |
 | **[Security Baseline & Vulnerability Compliance Auditor](https://github.com)** | **NIST SP 800-53, CIS Controls v8, SOC 2, CompTIA Security+** | Ordered ARN/IP sanitization, structural IAM wildcard & public SSH/RDP (`0.0.0.0/0`, `::/0`) hard-stops, CVSS >= 9.0 & legacy TLS gates, and POA&M sign-off exports. |
+| **[HIPAA Telehealth Compliance Pipeline](https://github.com)** | HIPAA Security Rule (45 CFR Part 164), NIST OSCAL v1.1.2 | Customer-managed KMS CMK rotation, TLS-only S3 Object Lock vault, Open Policy Agent (`Conftest`/Rego) fail-closed PR gates blocking wildcard IAM (`:*`), and GitHub Actions SARIF evidence artifacts. |
 
 
 ---
